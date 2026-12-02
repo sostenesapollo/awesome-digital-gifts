@@ -68,6 +68,7 @@ The gift arrives later, on purpose.
 - [FutureMe](https://www.futureme.org) — email to yourself or someone else, delivered on a chosen date. Free, been running since 2002.
 - [LetterMeLater](https://www.lettermelater.com) — same idea, supports attachments. Free tier.
 - [Gifts QR time capsule](https://giftsqr.com) — sealed page with photos, letter and video that refuses to open before the date you set.
+- [December Post](https://advent.songyougive.com/) — Free collaborative Advent calendar where friends leave notes, photos, or songs behind doors that unlock on their dates.
 
 ## Games and quizzes
 
