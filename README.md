@@ -46,6 +46,7 @@ Underused, and the one people replay.
 - [Whisper](https://whisper.sh) — anonymous confessions, not a gift tool, but people screenshot and send them.
 - [Gifts QR voice wall](https://giftsqr.com) — collects 20-second recordings from multiple people and plays them in sequence behind one QR.
 - [Otter.ai](https://otter.ai) — transcribe a long voice note so it reads as a letter.
+- [Fill My Mixtape](https://fillmymixtape.com) — a blank digital cassette with your friend's name on it; the group each adds a song and a reason, and the tape unseals at five and ten songs, free with no account.
 
 ## Video
 
