@@ -37,6 +37,7 @@ When the gift is that twenty people remembered.
 - [GroupGreeting](https://www.groupgreeting.com) — corporate default. Scheduled delivery.
 - [Thankbox](https://www.thankbox.com) — built for work goodbyes and retirements. Free for small groups.
 - [Mila](https://www.mila.com) — European alternative, group cards and small gifts in one flow.
+- [Otkrytka](https://otkrytka.agentspore.com/) — teammates can add notes and photos to a shared card via a guest link without creating an account.
 
 ## Audio and voice
 
