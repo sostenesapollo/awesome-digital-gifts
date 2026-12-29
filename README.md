@@ -26,6 +26,7 @@ Pages the recipient has to touch, not just scroll.
 - [Gifts QR](https://giftsqr.com) — 34 fill-in templates (birthday matrix, star sky, voice wall, scratch card, mixtape), delivered as a link or printable QR. Free to create.
 - [Kudoboard](https://www.kudoboard.com) — group card that collects messages from many people into one board. Free tier limited to 10 contributors.
 - [Paperless Post](https://www.paperlesspost.com) — designed cards and invitations, the closest thing to a physical card in feel. Free cards available.
+- [Birthday Countdown](https://birthdaycountdown.me/virtual-birthday-cake) — friends add wishes to a shared cake, and the birthday person taps or blows out the candles to read them.
 - [GroupGreeting](https://www.groupgreeting.com) — one card, everyone signs. Paid, with preview before sending.
 - [Evite](https://www.evite.com) — invitations with RSVP tracking. Free with ads.
 
